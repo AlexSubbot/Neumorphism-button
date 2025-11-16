@@ -1,0 +1,90 @@
+body {
+    background: #e8e8e8;
+}
+.button-neo {
+    padding: 12px 24px;
+    font-size: 18px;
+    color: #666666;
+    background: #e8e8e8;
+    border: 1px solid #e8e8e8;
+    border-radius: 8px;
+    box-shadow: 
+        6px 6px 12px #c5c5c5,
+        -6px -6px 12px #ffffff;
+    transition: all 0.3s;
+    cursor: pointer;
+    margin: 20px 20px;
+}
+
+.button-neo:active {
+    color: #cccccc;
+    box-shadow: 
+        inset 6px 6px 8px #c5c5c5,
+        inset -6px -6px 12px #ffffff;
+}
+
+.neo--bordered {
+    border: 1px solid #e8e8e8;
+    box-shadow: 
+        6px 6px 12px #c5c5c5,
+        -6px -6px 12px #ffffff,
+        inset 4px 4px 12px #c5c5c5,
+        inset -4px -4px 12px #ffffff;
+}
+
+.neo--bordered:active {
+    box-shadow: 
+        6px 6px 12px #c5c5c5,
+        -6px -6px 12px #ffffff;
+
+}
+
+.neo--rounded {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 50px;
+    height: 50px;
+    padding: 10px;
+    border-radius: 50%;
+}
+
+.button--bubble {
+    position: relative;
+}
+
+.button--bubble::after {
+    content: "";
+    position: absolute;
+    bottom: -10px;
+    left: calc(50% - 10px);
+    width: 20px;
+    height: 20px;
+    background: linear-gradient(
+        45deg,
+        #e8e8e8,
+        #e8e8e8 50%,
+        transparent 50%,
+        transparent 1px
+    );
+        
+    transform: rotate(-45deg);    
+}
+
+.neo--freeform {
+    box-shadow: none;
+    filter: 
+        drop-shadow(6px 6px 6px #c5c5c5)
+        drop-shadow(-6px -6px 6px #ffffff);
+}
+
+.button--bubble:active::after {
+    background: 
+        linear-gradient(
+            45deg,
+            #e8e8e8,
+            #f8f8f8 50%,
+            transparent 50%,
+            transparent 1px
+        );
+}
